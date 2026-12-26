@@ -20,7 +20,9 @@ reaches sleep itself ($12/month for ad-free dreams), landlords invent a fee
 for a machine ($75 pet rent for a Roomba — the joke is the fee category, not
 the robot), and the final inversion turns a free default behavior into a
 $299 luxury weekend. Specific prices make it quotable; every beat is an
-extension of a fee or subscription that already exists today.
+extension of a fee or subscription that already exists today. The price
+ladder ($12 → $75 → $299) escalates with each beat, so the cheapest charge
+buys back your sleep while the most expensive one buys back your absence.
 
 `main.ts` is deterministic, self-checks the 1–180 character gate, and writes
 the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).

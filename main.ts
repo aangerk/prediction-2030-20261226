@@ -16,6 +16,9 @@ if (!entry.trim()) {
 if (/[\r\n]/.test(entry)) {
   throw new Error("entry must be a single line");
 }
+if (entry !== entry.trim() || /\t/.test(entry) || / {2,}/.test(entry)) {
+  throw new Error("entry must have no leading/trailing whitespace, tabs, or double spaces");
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
